@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "frontend-expo",
+    "slug": "xmkt-frontend-jexelman",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "frontend-expo",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.xmkt.books",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "googleClientId": "983469817404-d7225crk182q0s7n3ut5n73jdjhvjf7u.apps.googleusercontent.com",
+      "eas": {
+        "projectId": "c504e95d-aa36-4eaa-9d42-96faa084763d"
+      }
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-secure-store"
+    ],
+    "owner": "jexelman"
+  }
+}
